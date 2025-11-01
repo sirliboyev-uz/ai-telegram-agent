@@ -1,0 +1,31 @@
+# Telegram Bot
+python-telegram-bot[job-queue]==21.9
+
+# AI/LLM
+openai==1.59.7
+anthropic==0.42.0
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.17.1
+
+# Scheduling
+apscheduler==3.10.4
+
+# News Fetching
+feedparser==6.0.11
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Data Validation
+pydantic==2.10.5
+pydantic-settings==2.7.1
+
+# Utilities
+python-dotenv==1.0.1
+pytz==2024.1
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.4
